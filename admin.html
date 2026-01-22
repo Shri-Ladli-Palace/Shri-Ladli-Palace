@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 30px;
+    }
+    th, td {
+      padding: 12px;
+      border: 1px solid #ccc;
+      text-align: center;
+    }
+    th {
+      background: #111;
+      color: #fff;
+    }
+    .logout {
+      background: crimson;
+      color: #fff;
+      padding: 8px 16px;
+      border: none;
+      cursor: pointer;
+      float: right;
+    }
+  </style>
+</head>
+<body>
+
+<script>
+  if (!sessionStorage.getItem("adminLoggedIn")) {
+    window.location.href = "admin-login.html";
+  }
+</script>
+
+<div class="section">
+  <button class="logout" onclick="logout()">Logout</button>
+  <h2>📋 Booking Records</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Mobile</th>
+        <th>Guests</th>
+        <th>Check-in</th>
+        <th>Check-out</th>
+        <th>Type</th>
+        <th>Payment</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody id="bookingData"></tbody>
+  </table>
+</div>
+
+<script src="admin.js"></script>
+<script>
+function logout(){
+  sessionStorage.removeItem("adminLoggedIn");
+  location.href = "admin-login.html";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,119 @@
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #ffffff;
+    color: #333;
+  }
+  
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    background: url("images/outdoor.jpg") center/cover no-repeat;
+  }
+  
+  .overlay {
+    min-height: 100vh;
+    background: rgba(0,0,0,0.55);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    padding: 20px;
+  }
+  
+  .overlay h1 {
+    font-size: 42px;
+    font-weight: 600;
+  }
+  
+  .overlay p {
+    font-size: 16px;
+    margin: 10px 0 20px;
+  }
+  
+  /* BUTTON */
+  .btn {
+    background: #25D366;
+    color: #fff;
+    padding: 14px 34px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s ease;
+  }
+  
+  .btn:hover {
+    background: #1ebd5a;
+  }
+  
+  /* SECTIONS */
+  .section {
+    padding: 80px 20px;
+    text-align: center;
+  }
+  
+  .light {
+    background: #f7f7f7;
+  }
+  
+  .section h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+  
+  .section p {
+    max-width: 600px;
+    margin: auto;
+    font-size: 15px;
+    color: #555;
+  }
+  
+  /* IMAGES */
+  .image {
+    width: 90%;
+    max-width: 700px;
+    border-radius: 14px;
+    margin: 25px 0;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  }
+  
+  /* GRID */
+  .grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+  }
+  
+  .grid img {
+    width: 300px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  }
+  
+  /* FOOTER */
+  footer {
+    background: #111;
+    color: #fff;
+    padding: 18px;
+    text-align: center;
+    font-size: 14px;
+  }
+  
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    .overlay h1 {
+      font-size: 30px;
+    }
+  
+    .grid img {
+      width: 90%;
+    }
+  }
+  

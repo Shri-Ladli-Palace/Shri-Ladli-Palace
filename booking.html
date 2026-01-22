@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Book Your Stay</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+
+<!-- Razorpay -->
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+<body>
+
+<section class="section light">
+  <h2>📝 Book Your Stay</h2>
+
+  <form id="bookingForm">
+    <input id="name" placeholder="Full Name" required>
+    <input id="mobile" placeholder="Mobile Number" required>
+
+    <input id="guests" type="number" placeholder="Number of Guests" required>
+
+    <label>Check-in</label>
+    <input id="checkin" type="date" required>
+
+    <label>Check-out</label>
+    <input id="checkout" type="date" required>
+
+    <select id="type" required>
+      <option value="">Select</option>
+      <option value="Room">Room (₹999)</option>
+      <option value="Hall">Hall (₹4999 / 24 hrs)</option>
+    </select>
+
+    <select id="payment" required>
+      <option value="">Payment Method</option>
+      <option value="Cash">Cash (Pay at Hotel)</option>
+      <option value="Online">Online Payment</option>
+    </select>
+
+    <button class="btn">Confirm Booking</button>
+  </form>
+
+  <div id="result"></div>
+</section>
+
+<script src="booking.js"></script>
+</body>
+</html>
